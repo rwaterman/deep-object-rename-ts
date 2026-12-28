@@ -2,7 +2,7 @@
 
 Zero-dependency helper to deeply rename either (1) object keys or (2) object values.
 
-ESM only. Requires Node.js 24+.
+ESM only. Requires Node.js 26+.
 
 ```sh
 npm install @rwaterman/deep-object-rename
